@@ -1,4 +1,4 @@
 # JAVA
 
 ***
-![](http://www.liveforsharing.com/image/java1.png)
+![](https://c.mail.com/@762177340418565608/KZ4FMSUDQyacFCUIKwjE9g)
